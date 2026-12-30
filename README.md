@@ -27,3 +27,14 @@ python3 build.py --target utils  # support utilities only
 ```
 
 Original per-target handoff and recovery notes are preserved in `dos/`, `nt/`, `utils/`, or `docs/`.
+
+## Known Original Bugs & DOS/NT Divergences (For Future Light-Patch Pass)
+
+> Kept verbatim in this repository to preserve byte-exactness (`cmp -s` exit 0). Planned for cleanup in a future light-patch branch.
+
+- **Preserved original bugs / `(sic)` quirks:**
+  - `TCPIRC.C`: /* (sic) never reached */
+- **Documented match-only forms, quirks & divergences (from original handoff/recovery docs):**
+  - *Toolchain:*
+    - Order of the exports follows the order of the prototypes.
+
