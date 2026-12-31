@@ -23,7 +23,7 @@ MODULES = Path.home().joinpath('Claude/ibw/bbs/software/MAJORBBS-WORLDGROUP/2 Mo
 ARCHIVE = MODULES / 'IRC Client/IRC Client unknown (1996-10-26) DOS.zip'
 TCPLIB = MODULES / 'Vircom Major TCP-IP/TCPLIB - TCPLIB 2.00-0 DOS.zip'
 
-RESEARCH = Path.home().joinpath('agent/dedos') / 'research'
+RESEARCH = Path(os.environ.get('RETRO_WORKSPACE', '.')) / 'research'
 MOUNTS = {
     'b': RESEARCH / 'dos-ico/toolchain/BC45',           # Borland C++ 4.52
     'p': RESEARCH / 'dos-ico/toolchain/PHAR312',        # Phar Lap 286|DOS-Extender SDK 3.12
